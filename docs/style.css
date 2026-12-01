@@ -388,8 +388,7 @@ button.kpi:hover { border-color: var(--tone); }
 .tag.abroad { background: var(--ink); color: var(--paper); opacity: .8; }
 .tag.tech { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 /* etiqueta longa quebra a linha em vez de alargar a página no celular */
-.tag { max-width: 100%; }
-.tag.tech { white-space: normal; overflow-wrap: anywhere; }
+.tag { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }   /* quebra só se não couber (quadro e lista) */
 .tag.big { background: var(--ink); color: var(--paper); }
 .tag.area { background: var(--violet-soft); color: var(--violet); }
 .tag.news { background: transparent; border: 1px dashed var(--muted); color: var(--ink); }
